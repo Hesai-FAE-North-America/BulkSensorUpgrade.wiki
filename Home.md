@@ -7,5 +7,5 @@
 5. Pull sensor configuration information and store in a unique file name
 6. Change back IP address to default.
 ## Environment
-1. Python3 
-   i. add required python packages here. 
+> 1. Python3 
+1. >    i. add required python packages here. 
